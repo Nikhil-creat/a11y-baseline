@@ -1,6 +1,6 @@
 issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
-WEB-001,,,,,,,Student,Open
-WEB-002,,,,,,,Student,Open
-WEB-003,,,,,,,Student,Open
-WEB-004,,,,,,,Student,Open
-WEB-005,,,,,,,Student,Open
+WEB-001,Home page,4.1.2,screenshots/accessibility-score-aria.jpg,High,Unannounced controls can receive focus,Use inert or tabindex -1,Student,Open
+WEB-002,Home page,1.3.1 / 2.4.1,screenshots/accessibility-failures.jpg,Medium,Cannot jump to main content,Add one main element,Student,Open
+WEB-003,Home page,3.1.1,screenshots/accessibility-failures.jpg,High,Wrong screen reader pronunciation,Add lang attribute,Student,Open
+WEB-004,Home page,N/A,screenshots/field-cls.jpg,Medium,Content moves during use,Reserve media dimensions,Student,Open
+WEB-005,Home page,N/A,screenshots/lab-lcp.jpg,Medium,Long wait on slow networks,Preload and compress main content,Student,Open
