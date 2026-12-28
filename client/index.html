@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AccessLens: accessibility audit tracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <h1>AccessLens</h1>
+    <p>Record accessibility issues, get AI fix ideas and export your report.</p>
+    <label>Import Lighthouse JSON report <input type="file" id="lh" accept=".json"></label>
+    <form id="form">
+      <h2>Add an issue</h2>
+      <label>Title <input name="title" required></label>
+      <label>Page or component <input name="page" required></label>
+      <label>WCAG reference <input name="wcag" placeholder="2.1.1 Keyboard"></label>
+      <label>Severity <select name="severity"><option>High</option><option selected>Medium</option><option>Low</option></select></label>
+      <label>Evidence <textarea name="evidence" required></textarea></label>
+      <button>Save issue</button>
+    </form>
+    <h2>Issues</h2>
+    <label>Search <input type="search" id="q"></label>
+    <label>Show <select id="filter"><option value="">All severities</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+    <p id="status" role="status"></p>
+    <ul id="list"></ul>
+    <button id="csv">Export CSV</button> <button id="md">Export report</button>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
